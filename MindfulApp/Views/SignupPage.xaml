@@ -22,7 +22,9 @@
 
                     <Entry x:Name="FullNameEntry" Placeholder="Full Name" TextColor="White" PlaceholderColor="#4D6B99"/>
                     <Entry x:Name="EmailEntry" Placeholder="Email Address" TextColor="White" PlaceholderColor="#4D6B99" Keyboard="Email"/>
-                    <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True" TextColor="White" PlaceholderColor="#4D6B99"/>
+                    <Entry x:Name="LocationEntry" Placeholder="Location" TextColor="White" PlaceholderColor="#4D6B99"/>
+                    <Entry x:Name="PhoneEntry" Placeholder="Phone" TextColor="White" PlaceholderColor="#4D6B99"/>
+                    <Entry x:Name="PasswordEntry" Placeholder="Password"  TextColor="White" PlaceholderColor="#4D6B99"/>
                     <Entry x:Name="ConfirmPasswordEntry" Placeholder="Confirm Password" IsPassword="True" TextColor="White" PlaceholderColor="#4D6B99"/>
 
                     <StackLayout Orientation="Horizontal" Spacing="10">

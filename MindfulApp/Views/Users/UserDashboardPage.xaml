@@ -9,7 +9,12 @@
     <StackLayout Spacing="20" VerticalOptions="StartAndExpand">
 
         <!-- Welcome message -->
-        <Label Text="Welcome, User!" FontSize="28" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
+        <Label x:Name="WelcomeLabel"
+           Text="Welcome, User!"
+           FontSize="28"
+           FontAttributes="Bold"
+           TextColor="White"
+           HorizontalOptions="Center"/> 
         <Label Text="Track your moods, meditate, and stay mindful." FontSize="16" TextColor="#A0AFCB" HorizontalOptions="Center"/>
 
         <!-- Quick Action Buttons -->
@@ -32,11 +37,22 @@
             </Frame>
 
             <!-- Meditation -->
-            <Frame BackgroundColor="#FF6B6B" CornerRadius="12" Padding="20" Grid.Row="0" Grid.Column="1" HasShadow="False">
+            <Frame BackgroundColor="#FF6B6B"
+               CornerRadius="12"
+               Padding="20"
+               Grid.Row="0"
+               Grid.Column="1"
+               HasShadow="False">       
+
+                <Frame.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnMeditationTapped"/>
+                </Frame.GestureRecognizers>
+
                 <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
                     <Label Text="🧘‍♂️" FontSize="36" HorizontalOptions="Center"/>
                     <Label Text="Meditation" TextColor="White" FontAttributes="Bold" HorizontalOptions="Center"/>
                 </StackLayout>
+
             </Frame>
 
             <!-- Affirmations -->

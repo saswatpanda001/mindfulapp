@@ -1,5 +1,6 @@
 ﻿using MindfulApp.Models;
 using MindfulApp.Services;
+using MindfulApp.Views.Users;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,6 +9,7 @@ using System.Threading.Tasks;
 
 using Xamarin.Forms;
 using Xamarin.Forms.Xaml;
+using static Xamarin.Essentials.Permissions;
 
 namespace MindfulApp.Views
 {
@@ -28,45 +30,81 @@ namespace MindfulApp.Views
             string email = EmailEntry.Text?.Trim();
             string password = PasswordEntry.Text;
             string confirmPassword = ConfirmPasswordEntry.Text;
+            string phone = PhoneEntry.Text?.Trim();
+            string location = LocationEntry.Text?.Trim();
 
-            // Validate required fields
-            if (string.IsNullOrEmpty(fullName))
+            // Empty field validation
+            if (string.IsNullOrEmpty(fullName) || string.IsNullOrEmpty(email) ||
+                string.IsNullOrEmpty(phone) || string.IsNullOrEmpty(location) ||
+                string.IsNullOrEmpty(password) || string.IsNullOrEmpty(confirmPassword))
             {
-                await DisplayAlert("Validation Error", "Full Name is required.", "OK");
+                await DisplayAlert("Error", "Please fill all fields.", "OK");
                 return;
             }
 
-            if (string.IsNullOrEmpty(email))
+            // Email format validation
+            if (!email.Contains("@") || !email.Contains("."))
             {
-                await DisplayAlert("Validation Error", "Email is required.", "OK");
+                await DisplayAlert("Error", "Please enter a valid email address.", "OK");
                 return;
             }
 
-            if (string.IsNullOrEmpty(password))
+            // Phone numeric check
+            if (!phone.All(char.IsDigit) || phone.Length != 10)
             {
-                await DisplayAlert("Validation Error", "Password is required.", "OK");
+                await DisplayAlert("Error", "Phone number must be exactly 10 digits.", "OK");
                 return;
             }
 
+            // Confirm password
             if (password != confirmPassword)
             {
-                await DisplayAlert("Validation Error", "Passwords do not match.", "OK");
+                await DisplayAlert("Error", "Passwords do not match.", "OK");
                 return;
             }
 
+            // Terms check
             if (!TermsCheckBox.IsChecked)
             {
                 await DisplayAlert("Error", "You must agree to the Terms and Privacy Policy.", "OK");
                 return;
             }
 
-            // Create User object
+            // ⛔ Fetch all users to check duplicates
+            var existingUsers = await _userService.GetAllUsersAsync();
+
+            // Check Full Name
+            if (existingUsers.Any(u =>
+                u.FullName.Equals(fullName, StringComparison.OrdinalIgnoreCase)))
+            {
+                await DisplayAlert("Error", "Full Name already exists.", "OK");
+                return;
+            }
+
+            // Check Email
+            if (existingUsers.Any(u =>
+                u.Email.Equals(email, StringComparison.OrdinalIgnoreCase)))
+            {
+                await DisplayAlert("Error", "Email already exists.", "OK");
+                return;
+            }
+
+            // Check Phone
+            if (existingUsers.Any(u => u.Phone == phone))
+            {
+                await DisplayAlert("Error", "Phone number already exists.", "OK");
+                return;
+            }
+
+            // Create user object
             var newUser = new User
             {
                 FullName = fullName,
                 Email = email,
-                
+                Phone = phone,
+                Location = location,
                 Password = password,
+                Role = "User",
                 CreatedDate = DateTime.Now
             };
 
@@ -75,8 +113,7 @@ namespace MindfulApp.Views
             if (isCreated)
             {
                 await DisplayAlert("Success", "Account created successfully!", "OK");
-                // Optionally navigate to login page
-                await Navigation.PopAsync();
+                await Navigation.PushAsync(new UserLoginPage());
             }
             else
             {

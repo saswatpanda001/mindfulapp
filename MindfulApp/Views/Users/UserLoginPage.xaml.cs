@@ -47,6 +47,7 @@ namespace MindfulApp.Views.Users
                 await DisplayAlert("Error", "Incorrect password.", "OK");
                 return;
             }
+            SessionManager.LoggedInUser = user;
 
             // Login success
             await DisplayAlert("Success", $"Welcome {user.FullName}!", "OK");

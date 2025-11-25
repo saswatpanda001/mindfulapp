@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
+using MindfulApp.Views;
 using Xamarin.Forms;
 using Xamarin.Forms.Xaml;
 
@@ -23,7 +23,7 @@ namespace MindfulApp.Views.Admin
 
         private async void OnAdminSignInClicked(object sender, EventArgs e)
         {
-            string email = EmailEntry.Text?.Trim();
+            string email = EmailEntry.Text?.Trim().ToLower();
             string password = PasswordEntry.Text;
 
             if (string.IsNullOrEmpty(email) || string.IsNullOrEmpty(password))
@@ -33,7 +33,7 @@ namespace MindfulApp.Views.Admin
             }
 
             var users = await _userService.GetAllUsersAsync();
-            var admin = users.Find(u => u.Email.Equals(email, StringComparison.OrdinalIgnoreCase) && u.Role == "Admin");
+            var admin = users.Find(u => u.Email.ToLower() == email && u.Role == "Admin");
 
             if (admin == null)
             {
@@ -47,8 +47,10 @@ namespace MindfulApp.Views.Admin
                 return;
             }
 
+            SessionManager.LoggedInUser = admin;
+
             await DisplayAlert("Success", $"Welcome Admin {admin.FullName}!", "OK");
-            // Navigate to admin dashboard
+            await Navigation.PushAsync(new AdminDashboardPage());
         }
     }
 }

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MindfulApp.Services;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -15,6 +16,17 @@ namespace MindfulApp.Views.Users
         public UserDashboardPage()
         {
             InitializeComponent();
+
+            // Set welcome message dynamically
+            string userName = SessionManager.LoggedInUser?.FullName ?? "User";
+            WelcomeLabel.Text = $"Welcome, {userName}!";
         }
+
+
+        private async void OnMeditationTapped(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new MeditationPage());
+        }
+
     }
 }

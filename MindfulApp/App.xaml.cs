@@ -13,8 +13,8 @@ namespace MindfulApp
         {
             InitializeComponent();
 
-       
-            MainPage = new LandingPage();
+
+            MainPage = new NavigationPage(new LandingPage());
         }
 
     }

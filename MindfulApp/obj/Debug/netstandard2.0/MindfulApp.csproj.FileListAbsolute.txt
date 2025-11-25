@@ -10,3 +10,12 @@ C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Users\UserLoginPage.xaml
 C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.AssemblyInfoInputs.cache
 C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.AssemblyInfo.cs
 C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.csproj.CoreCompileInputs.cache
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.sourcelink.json
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.dll
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\refint\MindfulApp.dll
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.pdb
+C:\MindfulApp\MindfulApp\bin\Debug\netstandard2.0\MindfulApp.deps.json
+C:\MindfulApp\MindfulApp\bin\Debug\netstandard2.0\MindfulApp.dll
+C:\MindfulApp\MindfulApp\bin\Debug\netstandard2.0\ref\MindfulApp.dll
+C:\MindfulApp\MindfulApp\bin\Debug\netstandard2.0\MindfulApp.pdb
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\XamlC.stamp

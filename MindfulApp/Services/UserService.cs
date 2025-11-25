@@ -11,7 +11,7 @@ namespace MindfulApp.Services
     public class UserService
     {
         private readonly HttpClient _client;
-        private readonly string baseUrl = "http://10.0.2.2:5265/api/User";
+        private readonly string baseUrl = "http://10.0.2.2:5265/api/Users";
 
         public UserService()
         {
