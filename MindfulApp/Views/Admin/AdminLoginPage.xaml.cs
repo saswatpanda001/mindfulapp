@@ -1,0 +1,54 @@
+﻿using MindfulApp.Services;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+using Xamarin.Forms;
+using Xamarin.Forms.Xaml;
+
+namespace MindfulApp.Views.Admin
+{
+    [XamlCompilation(XamlCompilationOptions.Compile)]
+    public partial class AdminLoginPage : ContentPage
+    {
+        private readonly UserService _userService;
+
+        public AdminLoginPage()
+        {
+            InitializeComponent();
+            _userService = new UserService();
+        }
+
+        private async void OnAdminSignInClicked(object sender, EventArgs e)
+        {
+            string email = EmailEntry.Text?.Trim();
+            string password = PasswordEntry.Text;
+
+            if (string.IsNullOrEmpty(email) || string.IsNullOrEmpty(password))
+            {
+                await DisplayAlert("Error", "Please enter both email and password.", "OK");
+                return;
+            }
+
+            var users = await _userService.GetAllUsersAsync();
+            var admin = users.Find(u => u.Email.Equals(email, StringComparison.OrdinalIgnoreCase) && u.Role == "Admin");
+
+            if (admin == null)
+            {
+                await DisplayAlert("Error", "No admin found with this email.", "OK");
+                return;
+            }
+
+            if (admin.Password != password)
+            {
+                await DisplayAlert("Error", "Incorrect password.", "OK");
+                return;
+            }
+
+            await DisplayAlert("Success", $"Welcome Admin {admin.FullName}!", "OK");
+            // Navigate to admin dashboard
+        }
+    }
+}

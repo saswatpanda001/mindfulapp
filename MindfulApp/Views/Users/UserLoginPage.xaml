@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MindfulApp.Views.Users.UserLoginPage"
+             Title="User Login"
+             BackgroundColor="#0E1633"
+             Padding="20,40,20,20">
+
+    <ScrollView>
+        <StackLayout Spacing="30" VerticalOptions="CenterAndExpand">
+
+            <Frame WidthRequest="80" HeightRequest="80" CornerRadius="40" BackgroundColor="#1B3BFF" HorizontalOptions="Center">
+                <Label Text="🌱" FontSize="36" TextColor="White" HorizontalOptions="Center" VerticalOptions="Center"/>
+            </Frame>
+
+            <Label Text="User Login" FontSize="32" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
+            <Label Text="Sign in to continue your wellness journey" FontSize="16" TextColor="#A0AFCB" HorizontalOptions="Center"/>
+
+            <Frame BackgroundColor="#1A2248" CornerRadius="12" Padding="20" HasShadow="False">
+                <StackLayout Spacing="20">
+
+                    <Entry x:Name="EmailEntry" Placeholder="Email Address" PlaceholderColor="#4D6B99" TextColor="White" Keyboard="Email"/>
+                    <Entry x:Name="PasswordEntry" Placeholder="Password" PlaceholderColor="#4D6B99" TextColor="White" IsPassword="True"/>
+
+                    <Button x:Name="SignInBtn" Text="SIGN IN" BackgroundColor="#1B3BFF" TextColor="White" CornerRadius="8" HeightRequest="50" Clicked="OnUserSignInClicked"/>
+                </StackLayout>
+            </Frame>
+
+            <StackLayout HorizontalOptions="Center" Spacing="5">
+
+                <!-- Info text -->
+                <Label Text="Your mental health journey starts here 🌱"
+           FontSize="14"
+           TextColor="#4D6B99"
+           HorizontalOptions="Center"/>
+
+                <!-- Links -->
+                <StackLayout Orientation="Horizontal" HorizontalOptions="Center" Spacing="10">
+                    <Label Text="Don't have an account?" FontSize="14" TextColor="#A0AFCB" VerticalOptions="Center"/>
+                    <Label Text="Sign Up"
+               FontSize="14"
+               FontAttributes="Bold"
+               TextColor="#1B3BFF"
+               VerticalOptions="Center">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnSignUpTapped"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+                </StackLayout>
+
+                <Label Text="Forgot Password?"
+           FontSize="14"
+           TextColor="#1B3BFF"
+           HorizontalOptions="Center">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnForgotPasswordTapped"/>
+                    </Label.GestureRecognizers>
+                </Label>
+
+            </StackLayout>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

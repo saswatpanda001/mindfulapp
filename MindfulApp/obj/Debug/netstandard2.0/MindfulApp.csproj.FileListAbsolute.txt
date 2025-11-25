@@ -1,0 +1,12 @@
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.csproj.AssemblyReference.cache
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\AppShell.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Admin\AdminLoginPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\LandingPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\SignupPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Users\UserDashboardPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Users\UserLoginPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.AssemblyInfoInputs.cache
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.AssemblyInfo.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\MindfulApp.csproj.CoreCompileInputs.cache

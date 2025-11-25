@@ -1,0 +1,387 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MindfulApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\users\\userloginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\users\\userloginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\admin\\adminloginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\admin\\adminloginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\landingpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\landingpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\signuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\signuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\services\\moodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\services\\moodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\models\\moodentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\models\\moodentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\users\\userdashboardpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\users\\userdashboardpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\users\\userdashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\users\\userdashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\users\\userloginpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\users\\userloginpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\admin\\adminloginpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\admin\\adminloginpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\signuppage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\signuppage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\services\\meditationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\services\\meditationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\services\\affirmationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\services\\affirmationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\views\\landingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\views\\landingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\models\\affirmationentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\models\\affirmationentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\models\\meditationsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\models\\meditationsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|c:\\mindfulapp\\mindfulapp\\gettingstarted.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D7334895-FD72-4889-BD57-60E93F72E4B6}|MindfulApp\\MindfulApp.csproj|solutionrelative:mindfulapp\\gettingstarted.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 386,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Services\\UserService.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Services\\UserService.cs",
+              "RelativeToolTip": "MindfulApp\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:12:54.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SignupPage.xaml.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\SignupPage.xaml.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\SignupPage.xaml.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\SignupPage.xaml.cs",
+              "RelativeToolTip": "MindfulApp\\Views\\SignupPage.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAEwEgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:15:15.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LandingPage.xaml",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\LandingPage.xaml",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\LandingPage.xaml",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\LandingPage.xaml",
+              "RelativeToolTip": "MindfulApp\\Views\\LandingPage.xaml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAEwC4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:06:32.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminLoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\Admin\\AdminLoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\Admin\\AdminLoginPage.xaml.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\Admin\\AdminLoginPage.xaml.cs",
+              "RelativeToolTip": "MindfulApp\\Views\\Admin\\AdminLoginPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAewCMAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:26:26.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Models\\User.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Models\\User.cs",
+              "RelativeToolTip": "MindfulApp\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:10:17.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserLoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\Users\\UserLoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\Users\\UserLoginPage.xaml.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\Users\\UserLoginPage.xaml.cs",
+              "RelativeToolTip": "MindfulApp\\Views\\Users\\UserLoginPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAewB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:25:26.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MoodService.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Services\\MoodService.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Services\\MoodService.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Services\\MoodService.cs",
+              "RelativeToolTip": "MindfulApp\\Services\\MoodService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wC8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:12:30.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MoodEntry.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Models\\MoodEntry.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Models\\MoodEntry.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Models\\MoodEntry.cs",
+              "RelativeToolTip": "MindfulApp\\Models\\MoodEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:47:40.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDashboardPage.xaml",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\Users\\UserDashboardPage.xaml",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\Users\\UserDashboardPage.xaml",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\Users\\UserDashboardPage.xaml",
+              "RelativeToolTip": "MindfulApp\\Views\\Users\\UserDashboardPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:27:07.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDashboardPage.xaml.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\Users\\UserDashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\Users\\UserDashboardPage.xaml.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\Users\\UserDashboardPage.xaml.cs",
+              "RelativeToolTip": "MindfulApp\\Views\\Users\\UserDashboardPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:35:38.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserLoginPage.xaml",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\Users\\UserLoginPage.xaml",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\Users\\UserLoginPage.xaml",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\Users\\UserLoginPage.xaml",
+              "RelativeToolTip": "MindfulApp\\Views\\Users\\UserLoginPage.xaml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwDsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:25:09.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminLoginPage.xaml",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\Admin\\AdminLoginPage.xaml",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\Admin\\AdminLoginPage.xaml",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\Admin\\AdminLoginPage.xaml",
+              "RelativeToolTip": "MindfulApp\\Views\\Admin\\AdminLoginPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:26:11.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SignupPage.xaml",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\SignupPage.xaml",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\SignupPage.xaml",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\SignupPage.xaml",
+              "RelativeToolTip": "MindfulApp\\Views\\SignupPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:14:58.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AffirmationService.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Services\\AffirmationService.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Services\\AffirmationService.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Services\\AffirmationService.cs",
+              "RelativeToolTip": "MindfulApp\\Services\\AffirmationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:13:32.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MeditationService.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Services\\MeditationService.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Services\\MeditationService.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Services\\MeditationService.cs",
+              "RelativeToolTip": "MindfulApp\\Services\\MeditationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:13:18.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AffirmationEntry.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Models\\AffirmationEntry.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Models\\AffirmationEntry.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Models\\AffirmationEntry.cs",
+              "RelativeToolTip": "MindfulApp\\Models\\AffirmationEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:10:55.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MeditationSession.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Models\\MeditationSession.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Models\\MeditationSession.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Models\\MeditationSession.cs",
+              "RelativeToolTip": "MindfulApp\\Models\\MeditationSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:10:37.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\App.xaml.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\App.xaml.cs",
+              "RelativeToolTip": "MindfulApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:07:19.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\App.xaml",
+              "RelativeDocumentMoniker": "MindfulApp\\App.xaml",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\App.xaml",
+              "RelativeToolTip": "MindfulApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:07:14.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LandingPage.xaml.cs",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\Views\\LandingPage.xaml.cs",
+              "RelativeDocumentMoniker": "MindfulApp\\Views\\LandingPage.xaml.cs",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\Views\\LandingPage.xaml.cs",
+              "RelativeToolTip": "MindfulApp\\Views\\LandingPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:06:52.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GettingStarted.txt",
+              "DocumentMoniker": "C:\\MindfulApp\\MindfulApp\\GettingStarted.txt",
+              "RelativeDocumentMoniker": "MindfulApp\\GettingStarted.txt",
+              "ToolTip": "C:\\MindfulApp\\MindfulApp\\GettingStarted.txt",
+              "RelativeToolTip": "MindfulApp\\GettingStarted.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-25T16:05:38.548Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 149,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
