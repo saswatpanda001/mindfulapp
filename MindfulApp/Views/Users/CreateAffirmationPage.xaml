@@ -6,6 +6,9 @@
              BackgroundColor="#F5F5F5">
 
     <StackLayout Padding="20" Spacing="18">
+        <Button Text="🏠 Home" Clicked="OnHomeClicked"
+BackgroundColor="Transparent" TextColor="#007BFF"
+HorizontalOptions="Start" FontAttributes="Bold"/>
 
         <Label Text="Create Affirmation"
                FontSize="22"
@@ -47,6 +50,13 @@
                 CornerRadius="8"
                 HeightRequest="46"
                 Clicked="OnSaveClicked"/>
+        
+        <Button Text="Affirmation History"
+             BackgroundColor="#4CAF50"
+             TextColor="White"
+             CornerRadius="8"
+             HeightRequest="46"
+             Clicked="OnAffirmationHistoryClicked"/>
 
     </StackLayout>
 

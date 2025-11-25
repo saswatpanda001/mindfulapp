@@ -18,12 +18,17 @@ namespace MindfulApp.Views.Admin
         public ManageMoodPage()
         {
             InitializeComponent();
+            NavigationPage.SetHasBackButton(this, false);
         }
 
         protected override async void OnAppearing()
         {
             base.OnAppearing();
             await LoadMoodsAsync();
+        }
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new AdminDashboardPage());
         }
 
         private async System.Threading.Tasks.Task LoadMoodsAsync()

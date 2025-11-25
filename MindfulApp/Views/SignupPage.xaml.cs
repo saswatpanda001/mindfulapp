@@ -22,7 +22,15 @@ namespace MindfulApp.Views
         {
             InitializeComponent();
             _userService = new UserService(); // Use the service we made earlier
+            NavigationPage.SetHasBackButton(this, false);
         }
+
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new LandingPage());
+        }
+
 
         private async void OnCreateAccountClicked(object sender, EventArgs e)
         {

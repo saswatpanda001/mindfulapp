@@ -19,3 +19,17 @@ C:\MindfulApp\MindfulApp\bin\Debug\netstandard2.0\MindfulApp.dll
 C:\MindfulApp\MindfulApp\bin\Debug\netstandard2.0\ref\MindfulApp.dll
 C:\MindfulApp\MindfulApp\bin\Debug\netstandard2.0\MindfulApp.pdb
 C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\XamlC.stamp
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Admin\AdminDashboardPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Admin\ManageMeditationPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Admin\ManageMoodDetailPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Admin\ManageMoodPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Admin\ManageUserDetailPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Admin\ManageUserPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\PasswordResetPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\ProfilePage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Users\AffirmationListPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Users\CreateAffirmationPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Users\MeditationPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Users\MeditationSessionHistoryPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Users\MoodHistoryPage.xaml.g.cs
+C:\MindfulApp\MindfulApp\obj\Debug\netstandard2.0\Views\Users\MoodTrackerPage.xaml.g.cs

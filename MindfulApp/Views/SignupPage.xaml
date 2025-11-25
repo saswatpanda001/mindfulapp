@@ -7,7 +7,12 @@
              Padding="20,40,20,20">
 
     <ScrollView>
+       
+        
         <StackLayout Spacing="30" VerticalOptions="CenterAndExpand">
+            <Button Text="🏠 Home" Clicked="OnHomeClicked"
+BackgroundColor="Transparent" TextColor="#007BFF"
+HorizontalOptions="Start" FontAttributes="Bold"/>
 
             <!-- App Logo / Icon -->
             <Frame WidthRequest="80" HeightRequest="80" CornerRadius="40" BackgroundColor="#1B3BFF" HorizontalOptions="Center">

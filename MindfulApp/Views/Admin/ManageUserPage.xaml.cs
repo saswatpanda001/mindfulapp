@@ -22,6 +22,7 @@ namespace MindfulApp.Views.Admin
         {
             InitializeComponent();
             BindingContext = this;
+            NavigationPage.SetHasBackButton(this, false);
         }
 
         protected override async void OnAppearing()
@@ -36,6 +37,11 @@ namespace MindfulApp.Views.Admin
             var users = await _userService.GetAllUsersAsync();
             foreach (var user in users)
                 Users.Add(user);
+        }
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new AdminDashboardPage());
         }
 
         private async void OnAddNewUserClicked(object sender, EventArgs e)

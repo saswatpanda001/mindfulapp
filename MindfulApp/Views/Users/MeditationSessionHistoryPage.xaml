@@ -5,6 +5,10 @@
              BackgroundColor="#061428">
 
     <StackLayout Padding="20">
+        <Button Text="🏠 Home" Clicked="OnHomeClicked"
+BackgroundColor="Transparent" TextColor="#007BFF"
+HorizontalOptions="Start" FontAttributes="Bold"/>
+
 
         <Label Text="Meditation History"
                FontSize="24"

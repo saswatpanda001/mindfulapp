@@ -26,6 +26,11 @@ namespace MindfulApp.Views.Admin
 
             LoadUsers();
             LoadExistingValues();
+            NavigationPage.SetHasBackButton(this, false);
+        }
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new AdminDashboardPage());
         }
 
         private async void LoadUsers()

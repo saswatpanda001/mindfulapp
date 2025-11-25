@@ -19,6 +19,7 @@ namespace MindfulApp.Views.Users
         {
             InitializeComponent();
             LoadAffirmations();
+            NavigationPage.SetHasBackButton(this, false);
         }
 
         private async void LoadAffirmations()
@@ -32,6 +33,11 @@ namespace MindfulApp.Views.Users
                 .ToList();
 
             AffirmationCollection.ItemsSource = userAffirmations;
+        }
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new UserDashboardPage());
         }
 
         private async void OnDeleteClicked(object sender, EventArgs e)

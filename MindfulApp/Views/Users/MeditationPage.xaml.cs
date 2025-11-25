@@ -21,6 +21,11 @@ namespace MindfulApp.Views.Users
         public MeditationPage()
         {
             InitializeComponent();
+            NavigationPage.SetHasBackButton(this, false);
+        }
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new UserDashboardPage());
         }
 
         private void OnPlayPauseTapped(object sender, EventArgs e)
@@ -101,5 +106,15 @@ namespace MindfulApp.Views.Users
             TimeLabel.Text = "00:00";
             PlayPauseLabel.Text = "▶";
         }
+
+        private async void OnMeditationSessionsClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new MeditationSessionHistoryPage());
+
+
+        }
+
+
+       
     }
 }

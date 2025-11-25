@@ -19,6 +19,11 @@ namespace MindfulApp.Views.Users
         {
             InitializeComponent();
             DateEntry.Text = DateTime.Now.ToString("dd-MMM-yyyy");
+            NavigationPage.SetHasBackButton(this, false);
+        }
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new UserDashboardPage());
         }
 
         private async void OnSaveClicked(object sender, EventArgs e)
@@ -50,12 +55,20 @@ namespace MindfulApp.Views.Users
             if (success)
             {
                 await DisplayAlert("Success", "Affirmation saved!", "OK");
-                await Navigation.PopAsync();
+                await Navigation.PushAsync(new AffirmationListPage());
             }
             else
             {
                 await DisplayAlert("Error", "Failed to save.", "OK");
             }
+        }
+
+
+        private async void OnAffirmationHistoryClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new AffirmationListPage());
+
+
         }
     }
 }

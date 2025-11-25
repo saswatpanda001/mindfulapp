@@ -11,7 +11,7 @@ namespace MindfulApp.Services
     public class MeditationService
     {
         private readonly HttpClient _client;
-        private readonly string baseUrl = "http://10.0.2.2:5265/api/Meditation";
+        private readonly string baseUrl = "http://10.0.2.2:5265/api/MeditationSessions";
 
         public MeditationService()
         {

@@ -19,6 +19,12 @@ namespace MindfulApp.Views.Admin
         {
             InitializeComponent();
             _userService = new UserService();
+            NavigationPage.SetHasBackButton(this, false);
+        }
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new LandingPage());
         }
 
         private async void OnAdminSignInClicked(object sender, EventArgs e)

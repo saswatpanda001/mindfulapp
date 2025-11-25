@@ -14,12 +14,18 @@ namespace MindfulApp.Views.Users
     {
         private readonly MoodService _moodService = new MoodService();
 
-        public MyMoodHistoryPage()
+        public MoodHistoryPage()
         {
             InitializeComponent();
             LoadMoods();
+            NavigationPage.SetHasBackButton(this, false);
         }
 
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new UserDashboardPage());
+
+        }
         private async void LoadMoods()
         {
             var user = SessionManager.LoggedInUser;

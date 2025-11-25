@@ -8,6 +8,9 @@
 
     <ScrollView>
         <StackLayout Spacing="30" VerticalOptions="CenterAndExpand">
+            <Button Text="🏠 Home" Clicked="OnHomeClicked"
+    BackgroundColor="Transparent" TextColor="#007BFF"
+    HorizontalOptions="Start" FontAttributes="Bold"/>
 
             <Frame WidthRequest="80" HeightRequest="80" CornerRadius="40" BackgroundColor="#1B3BFF" HorizontalOptions="Center">
                 <Label Text="🛡" FontSize="36" TextColor="White" HorizontalOptions="Center" VerticalOptions="Center"/>

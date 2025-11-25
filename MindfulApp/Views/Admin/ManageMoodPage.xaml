@@ -7,6 +7,9 @@
              Padding="10">
 
     <StackLayout Spacing="15">
+        <Button Text="🏠 Home" Clicked="OnHomeClicked"
+    BackgroundColor="Transparent" TextColor="#007BFF"
+    HorizontalOptions="Start" FontAttributes="Bold"/>
 
         <!-- Add New Mood Button -->
         <Button Text="Add New Mood" 

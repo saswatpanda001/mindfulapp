@@ -7,7 +7,12 @@
              Padding="20">
 
     <ScrollView>
+       
+        
         <StackLayout Spacing="20">
+            <Button Text="🏠 Home" Clicked="OnHomeClicked"
+BackgroundColor="Transparent" TextColor="#007BFF"
+HorizontalOptions="Start" FontAttributes="Bold"/>
 
             <Label Text="Edit Profile" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center" />
 

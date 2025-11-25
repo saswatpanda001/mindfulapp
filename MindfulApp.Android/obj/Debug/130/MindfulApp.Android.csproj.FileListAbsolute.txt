@@ -640,3 +640,4 @@ C:\MindfulApp\MindfulApp.Android\obj\Debug\130\stamp\_ConvertResourcesCases.stam
 C:\MindfulApp\MindfulApp.Android\obj\Debug\130\stamp\_GenerateJavaStubs.stamp
 C:\MindfulApp\MindfulApp.Android\obj\Debug\130\stamp\_GeneratePackageManagerJava.stamp
 C:\MindfulApp\MindfulApp.Android\obj\Debug\130\stamp\_ResolveLibraryProjectImports.stamp
+C:\MindfulApp\MindfulApp.Android\obj\Debug\130\res\drawable\logo.png

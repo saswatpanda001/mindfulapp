@@ -23,6 +23,14 @@ namespace MindfulApp.Views.Users
 
             // Set date
             DateLabel.Text = DateTime.Now.ToString("dd MMM yyyy");
+
+            NavigationPage.SetHasBackButton(this, false);
+        }
+
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new UserDashboardPage());
         }
 
         private readonly MoodService _moodService = new MoodService();
@@ -83,11 +91,20 @@ namespace MindfulApp.Views.Users
                 // Reset UI
                 MoodPicker.SelectedIndex = -1;
                 NotesEditor.Text = string.Empty;
+                await Navigation.PushAsync(new MoodHistoryPage());
             }
             else
             {
                 await DisplayAlert("Error", "Failed to save mood. Please try again.", "OK");
             }
         }
+        private async void OnMoodRecordsClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new MoodHistoryPage());
+
+
+        }
+
+        
     }
 }

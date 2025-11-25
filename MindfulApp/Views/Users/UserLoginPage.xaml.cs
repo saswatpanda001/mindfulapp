@@ -19,6 +19,12 @@ namespace MindfulApp.Views.Users
         {
             InitializeComponent();
             _userService = new UserService();
+            NavigationPage.SetHasBackButton(this, false);
+        }
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new LandingPage());
         }
 
         private async void OnUserSignInClicked(object sender, EventArgs e)
@@ -51,6 +57,7 @@ namespace MindfulApp.Views.Users
 
             // Login success
             await DisplayAlert("Success", $"Welcome {user.FullName}!", "OK");
+            await Navigation.PushAsync(new UserDashboardPage());
             // Navigate to user dashboard or main page
         }
 
@@ -65,7 +72,7 @@ namespace MindfulApp.Views.Users
         private async void OnForgotPasswordTapped(object sender, EventArgs e)
         {
             // Navigate to a ForgotPasswordPage
-            await Navigation.PushAsync(new SignupPage());
+            await Navigation.PushAsync(new PasswordResetPage());
         }
 
 

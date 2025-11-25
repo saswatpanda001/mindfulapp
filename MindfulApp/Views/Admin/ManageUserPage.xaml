@@ -7,6 +7,9 @@
              Padding="10">
 
     <StackLayout Spacing="15">
+        <Button Text="🏠 Home" Clicked="OnHomeClicked"
+    BackgroundColor="Transparent" TextColor="#007BFF"
+    HorizontalOptions="Start" FontAttributes="Bold"/>
 
         <Button Text="Add New User"
                 BackgroundColor="#1B3BFF"

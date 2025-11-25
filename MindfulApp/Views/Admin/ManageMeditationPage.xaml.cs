@@ -19,12 +19,18 @@ namespace MindfulApp.Views.Admin
         public ManageMeditationPage()
         {
             InitializeComponent();
+            NavigationPage.SetHasBackButton(this, false);
         }
 
         protected override async void OnAppearing()
         {
             base.OnAppearing();
             await LoadSessionsAsync();
+        }
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new AdminDashboardPage());
         }
 
         private readonly UserService _userService = new UserService();

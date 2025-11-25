@@ -1,5 +1,7 @@
 ﻿using MindfulApp.Models;
 using MindfulApp.Services;
+using MindfulApp.Views.Admin;
+using MindfulApp.Views.Users;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -27,6 +29,21 @@ namespace MindfulApp.Views
             EmailEntry.Text = _currentUser.Email;
             PhoneEntry.Text = _currentUser.Phone;
             LocationEntry.Text = _currentUser.Location;
+            NavigationPage.SetHasBackButton(this, false);
+        }
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            if (SessionManager.LoggedInUser.Role == "Admin")
+            {
+                await Navigation.PushAsync(new AdminDashboardPage());
+
+            }
+            else
+            {
+                await Navigation.PushAsync(new UserDashboardPage());
+            }
+
         }
 
         private async void OnSaveClicked(object sender, EventArgs e)
@@ -74,6 +91,15 @@ namespace MindfulApp.Views
             if (success)
             {
                 await DisplayAlert("Success", "Profile updated successfully!", "OK");
+                if (SessionManager.LoggedInUser.Role == "Admin")
+                {
+                    await Navigation.PushAsync(new AdminDashboardPage());
+
+                }
+                else {
+                    await Navigation.PushAsync(new UserDashboardPage());
+                }
+                
             }
             else
             {

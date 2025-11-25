@@ -19,6 +19,12 @@ namespace MindfulApp.Views.Users
         {
             InitializeComponent();
             LoadSessions();
+            NavigationPage.SetHasBackButton(this, false);
+        }
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new UserDashboardPage());
         }
 
         private async void LoadSessions()

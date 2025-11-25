@@ -5,106 +5,80 @@
              Title="Admin Dashboard"
              BackgroundColor="#0E1633"
              Padding="20">
-    
-    
 
-    <StackLayout Spacing="20" VerticalOptions="CenterAndExpand">
+    <ScrollView>
+        <StackLayout Spacing="20" VerticalOptions="Start">
 
-        <Label Text="Admin Dashboard" 
-               FontSize="28" 
-               FontAttributes="Bold" 
-               TextColor="White" 
-               HorizontalOptions="Center"/>
+            <Button Text="🏠 Logout" Clicked="OnHomeClicked"
+                    BackgroundColor="Transparent" TextColor="#007BFF"
+                    HorizontalOptions="Start" FontAttributes="Bold"/>
 
-        <Grid RowSpacing="15" ColumnSpacing="15">
-            <Grid.RowDefinitions>
-                <RowDefinition Height="Auto"/>
-                <RowDefinition Height="Auto"/>
-            </Grid.RowDefinitions>
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*"/>
-                <ColumnDefinition Width="*"/>
-            </Grid.ColumnDefinitions>
+            <Label Text="Admin Dashboard" 
+                   FontSize="28" 
+                   FontAttributes="Bold" 
+                   TextColor="White" 
+                   HorizontalOptions="Center"/>
 
-            <!-- Users -->
-            <Frame Grid.Row="0" Grid.Column="0" BackgroundColor="#1B3BFF" CornerRadius="12" Padding="10" HasShadow="True" HeightRequest="100">
-                <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
-                    <Label x:Name="TotalUsersLabel" Text="0" FontSize="24" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
-                    <Label Text="Users" FontSize="14" TextColor="White" HorizontalOptions="Center"/>
-                </StackLayout>
-            </Frame>
+            <Label x:Name="WelcomeLabel"
+                   Text="Welcome"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="#1B3BFF"
+                   HorizontalOptions="Start"
+                   Margin="10,0,0,10"/>
 
-            <!-- Mood Entries -->
-            <Frame Grid.Row="0" Grid.Column="1" BackgroundColor="#1B3BFF" CornerRadius="12" Padding="10" HasShadow="True" HeightRequest="100">
-                <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
-                    <Label x:Name="TotalMoodEntriesLabel" Text="0" FontSize="24" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
-                    <Label Text="Mood Entries" FontSize="14" TextColor="White" HorizontalOptions="Center"/>
-                </StackLayout>
-            </Frame>
+            <Grid RowSpacing="15" ColumnSpacing="15">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
 
-            <!-- Meditation Sessions -->
-            <Frame Grid.Row="1" Grid.Column="0" BackgroundColor="#1B3BFF" CornerRadius="12" Padding="10" HasShadow="True" HeightRequest="100">
-                <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
-                    <Label x:Name="TotalMeditationSessionsLabel" Text="0" FontSize="24" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
-                    <Label Text="Meditation Sessions" FontSize="14" TextColor="White" HorizontalOptions="Center"/>
-                </StackLayout>
-            </Frame>
+                <!-- Users -->
+                <Frame Grid.Row="0" Grid.Column="0" BackgroundColor="#1B3BFF" CornerRadius="12" Padding="10" HasShadow="True" HeightRequest="100">
+                    <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Label x:Name="TotalUsersLabel" Text="0" FontSize="24" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
+                        <Label Text="Users" FontSize="14" TextColor="White" HorizontalOptions="Center"/>
+                    </StackLayout>
+                </Frame>
 
-            <!-- Affirmations -->
-            <Frame Grid.Row="1" Grid.Column="1" BackgroundColor="#1B3BFF" CornerRadius="12" Padding="10" HasShadow="True" HeightRequest="100">
-                <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
-                    <Label x:Name="TotalAffirmationsLabel" Text="0" FontSize="24" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
-                    <Label Text="Affirmations" FontSize="14" TextColor="White" HorizontalOptions="Center"/>
-                </StackLayout>
-            </Frame>
-        </Grid>
-        
-        
+                <!-- Mood Entries -->
+                <Frame Grid.Row="0" Grid.Column="1" BackgroundColor="#1B3BFF" CornerRadius="12" Padding="10" HasShadow="True" HeightRequest="100">
+                    <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Label x:Name="TotalMoodEntriesLabel" Text="0" FontSize="24" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
+                        <Label Text="Mood Entries" FontSize="14" TextColor="White" HorizontalOptions="Center"/>
+                    </StackLayout>
+                </Frame>
 
-        <Button Text="Manage Users" 
-                BackgroundColor="#1B3BFF" 
-                TextColor="White"
-                CornerRadius="8"
-                HeightRequest="50"
-                Clicked="OnManageUsersClicked"/>
+                <!-- Meditation Sessions -->
+                <Frame Grid.Row="1" Grid.Column="0" BackgroundColor="#1B3BFF" CornerRadius="12" Padding="10" HasShadow="True" HeightRequest="100">
+                    <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Label x:Name="TotalMeditationSessionsLabel" Text="0" FontSize="24" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
+                        <Label Text="Meditation Sessions" FontSize="14" TextColor="White" HorizontalOptions="Center"/>
+                    </StackLayout>
+                </Frame>
 
-        <Button Text="View Mood Entries" 
-                BackgroundColor="#1B3BFF" 
-                TextColor="White"
-                CornerRadius="8"
-                HeightRequest="50"
-                Clicked="OnViewMoodEntriesClicked"/>
+                <!-- Affirmations -->
+                <Frame Grid.Row="1" Grid.Column="1" BackgroundColor="#1B3BFF" CornerRadius="12" Padding="10" HasShadow="True" HeightRequest="100">
+                    <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Label x:Name="TotalAffirmationsLabel" Text="0" FontSize="24" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center"/>
+                        <Label Text="Affirmations" FontSize="14" TextColor="White" HorizontalOptions="Center"/>
+                    </StackLayout>
+                </Frame>
+            </Grid>
 
-        <Button Text="View Meditation Sessions" 
-                BackgroundColor="#1B3BFF" 
-                TextColor="White"
-                CornerRadius="8"
-                HeightRequest="50"
-                Clicked="OnViewMeditationSessionsClicked"/>
+            <Button Text="Manage Users" BackgroundColor="#1B3BFF" TextColor="White" CornerRadius="8" HeightRequest="50" Clicked="OnManageUsersClicked"/>
+            <Button Text="View Mood Entries" BackgroundColor="#1B3BFF" TextColor="White" CornerRadius="8" HeightRequest="50" Clicked="OnMoodEntriesClicked"/>
+            <Button Text="View Meditation Sessions" BackgroundColor="#1B3BFF" TextColor="White" CornerRadius="8" HeightRequest="50" Clicked="OnMeditationSessionsClicked"/>
+            <Button Text="Profile" BackgroundColor="#1B3BFF" TextColor="White" CornerRadius="8" HeightRequest="50" Clicked="OnProfileClicked"/>
+            <Button Text="Reset Password" BackgroundColor="#1B3BFF" TextColor="White" CornerRadius="8" HeightRequest="50" Clicked="OnResetPasswordClicked"/>
+            <Button Text="Report and Summary" BackgroundColor="#1B3BFF" TextColor="White" CornerRadius="8" HeightRequest="50" Clicked="OnGenerateReportClicked"/>
+            <Button Text="Logout" BackgroundColor="#FF3B30" TextColor="White" CornerRadius="8" HeightRequest="50" Clicked="OnLogoutClicked"/>
 
-        <Button Text="View Affirmations" 
-                BackgroundColor="#1B3BFF" 
-                TextColor="White"
-                CornerRadius="8"
-                HeightRequest="50"
-                Clicked="OnViewAffirmationsClicked"/>
+        </StackLayout>
+    </ScrollView>
 
-        <Button Text="View Affirmations" 
-                BackgroundColor="#1B3BFF" 
-                TextColor="White"
-                CornerRadius="8"
-                HeightRequest="50"
-                Clicked="OnGenerateReportClicked"/>   
-
-
-
-        <Button Text="Logout" 
-                BackgroundColor="#FF3B30" 
-                TextColor="White"
-                CornerRadius="8"
-                HeightRequest="50"
-                Clicked="OnLogoutClicked"/>
-    </StackLayout>
-    
-    
 </ContentPage>

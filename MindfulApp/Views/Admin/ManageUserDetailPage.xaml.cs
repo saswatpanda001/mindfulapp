@@ -30,6 +30,12 @@ namespace MindfulApp.Views.Admin
                 PasswordEntry.Text = _editingUser.Password;
                 RolePicker.SelectedItem = _editingUser.Role;
             }
+            NavigationPage.SetHasBackButton(this, false);
+
+        }
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new AdminDashboardPage());
         }
 
         private async void OnSaveClicked(object sender, EventArgs e)

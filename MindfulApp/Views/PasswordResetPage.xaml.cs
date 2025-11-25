@@ -1,4 +1,6 @@
 ﻿using MindfulApp.Services;
+using MindfulApp.Views.Admin;
+using MindfulApp.Views.Users;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -19,6 +21,27 @@ namespace MindfulApp.Views
         {
             InitializeComponent();
             _userService = new UserService();
+            NavigationPage.SetHasBackButton(this, false);
+
+            // Set logged-in user email
+            if (SessionManager.LoggedInUser != null)
+            {
+                EmailEntry.Text = SessionManager.LoggedInUser.Email;
+            }
+        }
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            if (SessionManager.LoggedInUser.Role == "Admin")
+            {
+                await Navigation.PushAsync(new AdminDashboardPage());
+
+            }
+            else
+            {
+                await Navigation.PushAsync(new UserDashboardPage());
+            }
+
         }
 
         private async void OnResetPasswordClicked(object sender, EventArgs e)
@@ -64,7 +87,15 @@ namespace MindfulApp.Views
             if (success)
             {
                 await DisplayAlert("Success", "Password updated successfully!", "OK");
-                await Navigation.PopAsync();
+                if (SessionManager.LoggedInUser.Role == "Admin")
+                {
+                    await Navigation.PushAsync(new AdminDashboardPage());
+
+                }
+                else
+                {
+                    await Navigation.PushAsync(new UserDashboardPage());
+                }
             }
             else
             {

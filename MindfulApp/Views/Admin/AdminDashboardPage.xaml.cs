@@ -26,48 +26,88 @@ namespace MindfulApp.Views.Admin
         public AdminDashboardPage()
         {
             InitializeComponent();
+            SetWelcomeMessage();
+            _ = LoadStatisticsAsync();
+            NavigationPage.SetHasBackButton(this, false);
+        }
+
+        private async void OnHomeClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new LandingPage());
         }
 
         private async Task LoadStatisticsAsync()
         {
-            var users = await _userService.GetAllUsersAsync();
-            var moods = await _moodService.GetAllMoodsAsync();
-            var sessions = await _meditationService.GetAllSessionsAsync();
-            var affirmations = await _affirmationService.GetAllAffirmationsAsync();
+            try
+            {
+                var users = await _userService.GetAllUsersAsync();
+                var moods = await _moodService.GetAllMoodsAsync();
+                var sessions = await _meditationService.GetAllSessionsAsync();
+                var affirmations = await _affirmationService.GetAllAffirmationsAsync();
 
-            // Update labels directly (you'll need to give them x:Name in XAML)
-            TotalUsersLabel.Text = (users?.Count ?? 0).ToString();
-            TotalMoodEntriesLabel.Text = (moods?.Count ?? 0).ToString();
-            TotalMeditationSessionsLabel.Text = (sessions?.Count ?? 0).ToString();
-            TotalAffirmationsLabel.Text = (affirmations?.Count ?? 0).ToString();
+                TotalUsersLabel.Text = (users?.Count ?? 0).ToString();
+                TotalMoodEntriesLabel.Text = (moods?.Count ?? 0).ToString();
+                TotalMeditationSessionsLabel.Text = (sessions?.Count ?? 0).ToString();
+                TotalAffirmationsLabel.Text = (affirmations?.Count ?? 0).ToString();
+            }
+            catch (Exception ex)
+            {
+                await DisplayAlert("Error", $"Failed to load statistics: {ex.Message}", "OK");
+            }
+        }
+
+        private void SetWelcomeMessage()
+        {
+            var user = SessionManager.LoggedInUser;
+
+            if (user != null)
+            {
+                WelcomeLabel.Text = $"Welcome, {user.FullName}";
+            }
+            else
+            {
+                WelcomeLabel.Text = "Welcome, Admin";
+            }
         }
 
 
 
         private async void OnManageUsersClicked(object sender, EventArgs e)
         {
-            await Navigation.PushAsync(new ManageUserPage()); // Your user management page
+            await Navigation.PushAsync(new ManageUserPage());
         }
 
-        private async void OnViewMoodEntriesClicked(object sender, EventArgs e)
+        private async void OnMoodEntriesClicked(object sender, EventArgs e)
         {
-            await Navigation.PushAsync(new ManageUserPage()); // Page to view all mood entries
+            await Navigation.PushAsync(new ManageMoodPage());
         }
 
-        private async void OnViewMeditationSessionsClicked(object sender, EventArgs e)
+        private async void OnMeditationSessionsClicked(object sender, EventArgs e)
         {
-            await Navigation.PushAsync(new ManageUserPage()); // Page to view meditation sessions
+            await Navigation.PushAsync(new ManageMeditationPage());
         }
 
-        private async void OnViewAffirmationsClicked(object sender, EventArgs e)
+        private async void OnProfileClicked(object sender, EventArgs e)
         {
-            await Navigation.PushAsync(new ManageUserPage()); // Page to view affirmations
+            await Navigation.PushAsync(new ProfilePage(SessionManager.LoggedInUser));
         }
+
+        private async void OnResetPasswordClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new PasswordResetPage());
+        }
+
+        
 
         private async void OnLogoutClicked(object sender, EventArgs e)
         {
-            SessionManager.LoggedInUser = null;
-            await Navigation.PushAsync(new AdminLoginPage()); // or pop to root
+            bool confirm = await DisplayAlert("Logout", "Are you sure you want to logout?", "Yes", "No");
+
+            if (confirm)
+            {
+                SessionManager.LoggedInUser = null;
+                await Navigation.PushAsync(new LandingPage());
+            }
         }
 
 

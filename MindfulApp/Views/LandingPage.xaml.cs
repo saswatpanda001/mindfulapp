@@ -17,6 +17,7 @@ namespace MindfulApp.Views
         public LandingPage()
         {
             InitializeComponent();
+            NavigationPage.SetHasBackButton(this, false);
         }
 
         private async void AdminButton_Clicked(object sender, EventArgs e)

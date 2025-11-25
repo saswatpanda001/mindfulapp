@@ -9,6 +9,9 @@
 
     <ScrollView>
         <StackLayout Spacing="20">
+            <Button Text="🏠 Home" Clicked="OnHomeClicked"
+    BackgroundColor="Transparent" TextColor="#007BFF"
+    HorizontalOptions="Start" FontAttributes="Bold"/>
 
             <!-- Mood Picker -->
             <Picker x:Name="MoodPicker" Title="Select Mood">

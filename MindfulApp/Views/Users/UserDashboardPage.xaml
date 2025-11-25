@@ -7,6 +7,8 @@
              Padding="20,40,20,20">
 
     <StackLayout Spacing="20" VerticalOptions="StartAndExpand">
+       
+        
 
         <!-- Welcome message -->
         <Label x:Name="WelcomeLabel"
@@ -30,6 +32,10 @@
 
             <!-- Mood Tracker -->
             <Frame BackgroundColor="#1B3BFF" CornerRadius="12" Padding="20" Grid.Row="0" Grid.Column="0" HasShadow="False">
+                <Frame.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnMoodTrackerTapped"/>
+                </Frame.GestureRecognizers>
+                
                 <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
                     <Label Text="😌" FontSize="36" HorizontalOptions="Center"/>
                     <Label Text="Mood Tracker" TextColor="White" FontAttributes="Bold" HorizontalOptions="Center"/>
@@ -57,6 +63,9 @@
 
             <!-- Affirmations -->
             <Frame BackgroundColor="#1ABC9C" CornerRadius="12" Padding="20" Grid.Row="1" Grid.Column="0" HasShadow="False">
+                <Frame.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnAffirmationsTapped"/>
+                </Frame.GestureRecognizers>
                 <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
                     <Label Text="🌱" FontSize="36" HorizontalOptions="Center"/>
                     <Label Text="Affirmations" TextColor="White" FontAttributes="Bold" HorizontalOptions="Center"/>
@@ -65,13 +74,32 @@
 
             <!-- Settings -->
             <Frame BackgroundColor="#F39C12" CornerRadius="12" Padding="20" Grid.Row="1" Grid.Column="1" HasShadow="False">
+                <Frame.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnProfileTapped"/>
+                </Frame.GestureRecognizers>
                 <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
                     <Label Text="⚙️" FontSize="36" HorizontalOptions="Center"/>
-                    <Label Text="Settings" TextColor="White" FontAttributes="Bold" HorizontalOptions="Center"/>
+                    <Label Text="Profile" TextColor="White" FontAttributes="Bold" HorizontalOptions="Center"/>
                 </StackLayout>
             </Frame>
 
         </Grid>
+        <Button Text="Reset Password"
+            BackgroundColor="#FF5252"
+            TextColor="White"
+            CornerRadius="10"
+            HeightRequest="36"
+            Clicked="OnResetPasswordClicked"/>
+
+        <Button Text="Logout"
+            BackgroundColor="#FF5252"
+            TextColor="White"
+            CornerRadius="10"
+            HeightRequest="36"
+            Clicked="OnLogoutClicked"
+            />
+
+           
 
         <!-- Footer -->
         <Label Text="Keep track of your mindfulness journey daily 🌿" FontSize="14" TextColor="#4D6B99" HorizontalOptions="Center" Margin="0,20,0,0"/>

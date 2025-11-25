@@ -7,6 +7,9 @@
              Padding="10">
 
     <StackLayout Spacing="15">
+        <Button Text="🏠 Home" Clicked="OnHomeClicked"
+    BackgroundColor="Transparent" TextColor="#007BFF"
+    HorizontalOptions="Start" FontAttributes="Bold"/>
 
         <!-- Top Controls: Select All + Delete -->
         <Grid Padding="0,0,0,10" ColumnSpacing="10">

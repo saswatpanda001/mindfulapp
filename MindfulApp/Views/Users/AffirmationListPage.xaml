@@ -6,6 +6,9 @@
              BackgroundColor="#F5F5F5">
 
     <StackLayout Padding="15" Spacing="15">
+        <Button Text="🏠 Home" Clicked="OnHomeClicked"
+BackgroundColor="Transparent" TextColor="#007BFF"
+HorizontalOptions="Start" FontAttributes="Bold"/>
 
         <Label Text="My Affirmations"
                FontSize="22"

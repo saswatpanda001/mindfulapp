@@ -8,6 +8,10 @@
     <ContentPage.Content>
 
         <StackLayout Padding="15">
+            <Button Text="🏠 Home" Clicked="OnHomeClicked"
+BackgroundColor="Transparent" TextColor="#007BFF"
+HorizontalOptions="Start" FontAttributes="Bold"/>
+            
 
             <ListView x:Name="MoodListView"
                       HasUnevenRows="True"
